@@ -1,4 +1,4 @@
-﻿﻿<!DOCTYPE html>
+﻿﻿﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -314,44 +314,52 @@ padding:14px 8px;font-size:.94rem;font-weight:800;border-radius:14px;
 .promo-hint{width:100%;justify-content:space-between;}
 }
 
-/* ---------- event banner ---------- */
-.event-banner-wrap{
-  position:relative;z-index:1;
-  width:100%;max-width:680px;
-  margin:0 auto 0;
-  border-radius:24px;overflow:hidden;
-  box-shadow:0 20px 60px rgba(10,40,120,.55);
-  cursor:pointer;
-  display:block;
+
+
+/* ---------- bg image rotator ---------- */
+#bg-image{
+  position:fixed;top:0;left:0;width:100%;height:100%;
+  background-size:cover;background-position:center top;
+  background-repeat:no-repeat;
+  z-index:-1;
+  transition:opacity .6s ease;
 }
-.event-banner-wrap img{
-  display:block;width:100%;height:auto;
-  border-radius:24px;
+#bg-image::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(to bottom,
+    rgba(4,11,28,.55) 0%,
+    rgba(4,11,28,.70) 50%,
+    rgba(4,11,28,.92) 100%);
 }
-/* promo overlay — позиционируется над полем «Código promocional:» в нижней части баннера */
-.banner-promo-overlay{
-  position:absolute;
-  /* координаты подобраны под большинство баннеров (поле в нижней трети) */
-  bottom:14%;left:50%;
+/* промокод поверх фона — фиксированный, поверх всего */
+#bg-promo{
+  position:fixed;
+  /* позиция: нижняя треть экрана, по центру — туда где поле промокода на баннерах */
+  bottom:22%;left:50%;
   transform:translateX(-50%);
-  background:rgba(255,255,255,0.0);
-  color:#111;
+  z-index:5;
+  pointer-events:none;
+  text-align:center;
   font-family:'Segoe UI',Roboto,Arial,sans-serif;
   font-weight:900;
-  font-size:clamp(1rem,3.5vw,1.5rem);
-  letter-spacing:3px;
-  pointer-events:none;
+  font-size:clamp(1.1rem,4vw,1.9rem);
+  letter-spacing:4px;
+  color:#111;
+  /* имитация поля ввода с баннеров */
+  background:rgba(255,255,255,0.88);
+  padding:8px 32px;
+  border-radius:10px;
+  min-width:220px;
+  box-shadow:0 2px 16px rgba(0,0,0,.18);
   white-space:nowrap;
-  text-align:center;
-  width:60%;
 }
 @media(max-width:640px){
-  .event-banner-wrap{border-radius:16px;}
-  .banner-promo-overlay{font-size:1rem;letter-spacing:2px;}
-}
-</style>
+  #bg-promo{font-size:1.1rem;padding:7px 20px;letter-spacing:2px;bottom:18%;}
+}</style>
 </head>
 <body>
+<div id="bg-image"></div>
+<div id="bg-promo">1w_55505</div>
 
 <div class="glow glow-1"></div>
 <div class="glow glow-2"></div>
@@ -363,9 +371,6 @@ padding:14px 8px;font-size:.94rem;font-weight:800;border-radius:14px;
 <a class="header-btn" href="https://lknj.cc/af793c" target="_blank" rel="nofollow noopener noreferrer">Criar Conta (+500%)</a>
 </div>
 </header>
-
-<!-- ================= EVENT BANNER ================= -->
-<div id="event-banner" style="padding:28px 24px 0;max-width:1080px;margin:0 auto;position:relative;z-index:1;"></div>
 
 <!-- ================= HERO ================= -->
 <section class="hero">
@@ -560,36 +565,17 @@ setTimeout(() => { el.textContent = '1w_55505'; }, 2000);
 </script>
 
 
+
+
 <script>
 (function(){
-  var PROMO = '1w_55505';
-  var LINK  = 'https://lknj.cc/af793c';
-  // Список картинок — подгружаются из папки /img/ в репозитории
   var imgs = [
     'img/1.jpg','img/2.jpg','img/3.jpg','img/4.jpg',
     'img/5.jpg','img/6.jpg','img/7.jpg','img/8.jpg','img/9.jpg'
   ];
   var pick = imgs[Math.floor(Math.random() * imgs.length)];
-
-  var wrap = document.getElementById('event-banner');
-  if(!wrap) return;
-
-  var a = document.createElement('a');
-  a.href = LINK; a.target='_blank'; a.rel='nofollow noopener noreferrer';
-  a.className = 'event-banner-wrap';
-
-  var img = document.createElement('img');
-  img.src = pick; img.alt = '1win — código promocional ' + PROMO;
-  img.loading = 'lazy';
-
-  var overlay = document.createElement('div');
-  overlay.className = 'banner-promo-overlay';
-  overlay.textContent = PROMO;
-
-  a.appendChild(img);
-  a.appendChild(overlay);
-  wrap.appendChild(a);
+  var el = document.getElementById('bg-image');
+  if(el) el.style.backgroundImage = 'url(' + pick + ')';
 })();
-</script>
-</body>
+</script></body>
 </html>
