@@ -1,4 +1,4 @@
-﻿﻿﻿﻿<!DOCTYPE html>
+﻿﻿﻿﻿﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -8,16 +8,16 @@
 <meta name="description" content="Ative seu bônus de boas-vindas de +500% e acesse a plataforma oficial com liberação imediata via Pix.">
 <style>
 :root{
---bg:#040b1c;
---bg2:#08122b;
---card:rgba(20,42,92,.55);
---blue:#2b7fff;
---blue-light:#5aa2ff;
---blue-neon:#3d8bff;
---cyan:#35c8ff;
---green:#22c55e;
---text:#eaf2ff;
---muted:#8fa8d4;
+--bg:#011a0a;
+--bg2:#022d10;
+--card:rgba(0,40,15,.60);
+--blue:#009c3b;
+--blue-light:#ffdf00;
+--blue-neon:#00b945;
+--cyan:#ffdf00;
+--green:#009c3b;
+--text:#f5fff7;
+--muted:#7dbf8a;
 --radius:20px;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
@@ -33,39 +33,39 @@ a{text-decoration:none;color:inherit;}
 
 /* ---------- background glow ---------- */
 .glow{position:fixed;border-radius:50%;filter:blur(120px);opacity:.5;pointer-events:none;z-index:0;}
-.glow-1{width:520px;height:520px;background:#123a8f;top:-160px;left:-140px;}
-.glow-2{width:460px;height:460px;background:#0d2f77;bottom:-160px;right:-120px;}
-.glow-3{width:300px;height:300px;background:#1a5fd4;top:40%;left:60%;opacity:.3;}
+.glow-1{width:520px;height:520px;background:#004d1a;top:-160px;left:-140px;}
+.glow-2{width:460px;height:460px;background:#002d10;bottom:-160px;right:-120px;}
+.glow-3{width:300px;height:300px;background:#009c3b;top:40%;left:60%;opacity:.3;}
 
 /* ---------- header ---------- */
 header{
 position:fixed;top:0;left:0;right:0;z-index:20;
-background:rgba(4,11,28,.88);
+background:rgba(0,20,8,.90);
 backdrop-filter:blur(12px);
-border-bottom:1px solid rgba(90,162,255,.15);
+border-bottom:1px solid rgba(0,185,69,.20);
 }
 .header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0;}
 .logo{font-size:1.7rem;font-weight:900;letter-spacing:.5px;}
 .logo span{
-background:linear-gradient(90deg,var(--blue-neon),var(--cyan));
+background:linear-gradient(90deg,#ffdf00,#009c3b);
 -webkit-background-clip:text;background-clip:text;color:transparent;
 }
 .header-btn{
-background:linear-gradient(135deg,var(--blue),#1a5fd4);
+background:linear-gradient(135deg,#009c3b,#006b28);
 color:#fff;font-weight:700;font-size:.92rem;
 padding:10px 24px;border-radius:999px;
-box-shadow:0 6px 20px rgba(43,127,255,.45);
+box-shadow:0 6px 20px rgba(0,185,69,.45);
 transition:.25s;
 }
-.header-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(43,127,255,.65);}
+.header-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,185,69,.65);}
 
 /* ---------- hero ---------- */
 .hero{position:relative;padding:100px 0 76px;z-index:1;}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;}
 .badge{
 display:inline-flex;align-items:center;gap:8px;
-background:rgba(43,127,255,.14);
-border:1px solid rgba(90,162,255,.45);
+background:rgba(0,155,59,.18);
+border:1px solid rgba(255,223,0,.55);
 color:var(--blue-light);
 padding:7px 16px;border-radius:999px;
 font-size:.84rem;font-weight:700;letter-spacing:.3px;
@@ -78,7 +78,7 @@ margin-bottom:18px;
 font-weight:900;
 }
 .hero h1 .grad{
-background:linear-gradient(90deg,var(--blue-neon),var(--cyan));
+background:linear-gradient(90deg,#ffdf00,#009c3b);
 -webkit-background-clip:text;background-clip:text;color:transparent;
 }
 .hero .sub{color:var(--muted);font-size:1.05rem;max-width:490px;margin-bottom:28px;}
@@ -91,31 +91,31 @@ transition:.25s;cursor:pointer;border:none;
 }
 .btn svg{width:20px;height:20px;flex:none;}
 .btn-primary{
-background:linear-gradient(135deg,var(--blue-neon),#1a5fd4);
+background:linear-gradient(135deg,#009c3b,#006b28);
 color:#fff;
-box-shadow:0 10px 30px rgba(43,127,255,.5);
+box-shadow:0 10px 30px rgba(0,156,59,.5);
 }
-.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(43,127,255,.7);}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,156,59,.7);}
 .btn-ghost{
 background:rgba(90,162,255,.1);
-border:2px solid rgba(90,162,255,.5);
+border:2px solid rgba(255,223,0,.6);
 color:var(--text);
 }
-.btn-ghost:hover{background:rgba(90,162,255,.22);transform:translateY(-3px);}
+.btn-ghost:hover{background:rgba(255,223,0,.12);transform:translateY(-3px);}
 
 /* ---------- copyable promo ---------- */
 .promo-hint{
 margin-top:24px;display:inline-flex;align-items:center;gap:12px;
-background:var(--card);border:1px dashed rgba(90,162,255,.55);
+background:var(--card);border:1px dashed rgba(255,223,0,.55);
 padding:10px 18px;border-radius:14px;
 color:var(--muted);font-size:.92rem;
 cursor:pointer;transition:.2s;user-select:none;
 }
-.promo-hint:hover{border-color:var(--cyan);background:rgba(20,42,92,.8);}
+.promo-hint:hover{border-color:#ffdf00;background:rgba(0,40,15,.85);}
 .promo-code{
 display:inline-flex;align-items:center;gap:6px;
-background:linear-gradient(135deg,var(--blue-neon),var(--cyan));
-color:#04102b;font-weight:900;letter-spacing:1.8px;
+background:linear-gradient(135deg,#ffdf00,#ffc800);
+color:#002776;font-weight:900;letter-spacing:1.8px;
 padding:6px 14px;border-radius:10px;font-size:1rem;
 transition:.2s;
 }
@@ -134,19 +134,19 @@ letter-spacing:.5px;
 @keyframes float{0%,100%{transform:translateY(0) rotate(-8deg);}50%{transform:translateY(-16px) rotate(10deg);}}
 .phone{
 width:280px;
-background:linear-gradient(160deg,#0c1c42,#081230);
-border:3px solid rgba(90,162,255,.35);
+background:linear-gradient(160deg,#021a09,#01100a);
+border:3px solid rgba(0,185,69,.35);
 border-radius:38px;
 padding:36px 16px 20px;
-box-shadow:0 30px 80px rgba(20,70,190,.45), inset 0 0 40px rgba(43,127,255,.12);
+box-shadow:0 30px 80px rgba(0,80,30,.55), inset 0 0 40px rgba(0,185,69,.12);
 position:relative;
 }
 .phone::before{content:'';position:absolute;top:14px;left:50%;transform:translateX(-50%);width:86px;height:7px;background:#03081a;border-radius:999px;}
 .reg-title{font-weight:800;font-size:1.12rem;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;}
 .reg-title span{font-size:.74rem;color:var(--cyan);background:rgba(53,200,255,.14);padding:3px 9px;border-radius:999px;}
 .field{
-background:rgba(90,162,255,.1);
-border:1px solid rgba(90,162,255,.25);
+background:rgba(0,155,59,.12);
+border:1px solid rgba(0,185,69,.28);
 border-radius:12px;
 padding:10px 14px;
 font-size:.82rem;color:var(--muted);
@@ -157,8 +157,8 @@ margin-bottom:9px;
 .field .chev{margin-left:auto;}
 .phone .promo{
 margin-top:4px;
-background:linear-gradient(135deg,rgba(43,127,255,.35),rgba(53,200,255,.25));
-border:1px solid rgba(90,162,255,.5);
+background:linear-gradient(135deg,rgba(0,155,59,.35),rgba(255,223,0,.2));
+border:1px solid rgba(255,223,0,.5);
 border-radius:12px;
 padding:10px 14px;
 font-size:.78rem;color:var(--text);
@@ -168,13 +168,13 @@ cursor:pointer;
 .phone .promo b{letter-spacing:1.5px;font-size:.95rem;color:#fff;}
 .phone .cta{
 display:block;margin-top:14px;text-align:center;
-background:linear-gradient(135deg,var(--blue-neon),#1a5fd4);
+background:linear-gradient(135deg,#009c3b,#006b28);
 border-radius:12px;padding:13px;
 font-weight:800;font-size:.92rem;color:#fff;
-box-shadow:0 8px 20px rgba(43,127,255,.5);
+box-shadow:0 8px 20px rgba(0,156,59,.5);
 transition:.2s;
 }
-.phone .cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(43,127,255,.7);}
+.phone .cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,156,59,.7);}
 .phone .foot{margin-top:10px;text-align:center;font-size:.68rem;color:var(--muted);}
 
 /* ---------- stats strip ---------- */
@@ -187,10 +187,10 @@ border-radius:var(--radius);
 padding:22px 16px;text-align:center;
 transition:.25s;
 }
-.stat:hover{transform:translateY(-4px);border-color:rgba(90,162,255,.5);}
+.stat:hover{transform:translateY(-4px);border-color:rgba(255,223,0,.6);}
 .stat .num{
 font-size:1.75rem;font-weight:900;
-background:linear-gradient(90deg,var(--blue-light),var(--cyan));
+background:linear-gradient(90deg,#ffdf00,#009c3b);
 -webkit-background-clip:text;background-clip:text;color:transparent;
 }
 .stat .lbl{color:var(--muted);font-size:.84rem;margin-top:4px;}
@@ -214,13 +214,13 @@ position:relative;overflow:hidden;
 .card::before{
 content:'';position:absolute;top:-60px;right:-60px;
 width:150px;height:150px;border-radius:50%;
-background:radial-gradient(circle,rgba(43,127,255,.3),transparent 70%);
+background:radial-gradient(circle,rgba(0,185,69,.3),transparent 70%);
 }
-.card:hover{transform:translateY(-6px);border-color:rgba(90,162,255,.55);box-shadow:0 20px 44px rgba(10,40,120,.5);}
+.card:hover{transform:translateY(-6px);border-color:rgba(255,223,0,.55);box-shadow:0 20px 44px rgba(0,60,20,.6);}
 .icon-wrap{
 width:54px;height:54px;border-radius:16px;
-background:linear-gradient(135deg,rgba(43,127,255,.3),rgba(53,200,255,.15));
-border:1px solid rgba(90,162,255,.4);
+background:linear-gradient(135deg,rgba(0,155,59,.3),rgba(255,223,0,.15));
+border:1px solid rgba(0,185,69,.4);
 display:flex;align-items:center;justify-content:center;
 margin-bottom:16px;
 }
@@ -229,7 +229,7 @@ margin-bottom:16px;
 .card p{color:var(--muted);font-size:.92rem;}
 
 /* ---------- steps ---------- */
-.how{position:relative;z-index:1;padding:48px 0;background:linear-gradient(180deg,transparent,rgba(8,18,43,.9),transparent);}
+.how{position:relative;z-index:1;padding:48px 0;background:linear-gradient(180deg,transparent,rgba(0,25,10,.9),transparent);}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
 .step{
 background:var(--card);
@@ -239,11 +239,11 @@ padding:24px 20px;
 }
 .step-num{
 width:38px;height:38px;border-radius:12px;
-background:linear-gradient(135deg,var(--blue-neon),#1a5fd4);
+background:linear-gradient(135deg,#009c3b,#006b28);
 display:flex;align-items:center;justify-content:center;
 font-weight:900;font-size:1.05rem;color:#fff;
 margin-bottom:14px;
-box-shadow:0 6px 18px rgba(43,127,255,.5);
+box-shadow:0 6px 18px rgba(0,156,59,.5);
 }
 .step h3{font-size:1rem;margin-bottom:6px;}
 .step p{color:var(--muted);font-size:.86rem;}
@@ -252,23 +252,23 @@ box-shadow:0 6px 18px rgba(43,127,255,.5);
 .promo-sec{position:relative;z-index:1;padding:56px 0;}
 .promo-card{
 max-width:640px;margin:0 auto;text-align:center;
-background:linear-gradient(150deg,rgba(20,42,92,.85),rgba(10,24,60,.95));
-border:1px solid rgba(90,162,255,.4);
+background:linear-gradient(150deg,rgba(0,40,15,.88),rgba(0,20,8,.97));
+border:1px solid rgba(255,223,0,.4);
 border-radius:28px;
 padding:46px 28px;
-box-shadow:0 30px 80px rgba(10,40,120,.5);
+box-shadow:0 30px 80px rgba(0,60,20,.6);
 position:relative;overflow:hidden;
 }
 .promo-card::before{
 content:'';position:absolute;top:-80px;left:50%;transform:translateX(-50%);
 width:320px;height:200px;border-radius:50%;
-background:radial-gradient(ellipse,rgba(53,200,255,.35),transparent 70%);
+background:radial-gradient(ellipse,rgba(255,223,0,.3),transparent 70%);
 }
 .promo-card h2{font-size:1.5rem;font-weight:900;margin-bottom:6px;position:relative;}
 .promo-big{
 display:inline-block;
 font-size:clamp(2.5rem,7vw,3.6rem);font-weight:900;letter-spacing:8px;
-background:linear-gradient(90deg,var(--blue-light),var(--cyan));
+background:linear-gradient(90deg,#ffdf00,#009c3b);
 -webkit-background-clip:text;background-clip:text;color:transparent;
 margin:10px 0;position:relative;cursor:pointer;
 }
@@ -278,7 +278,7 @@ margin:10px 0;position:relative;cursor:pointer;
 footer{
 position:relative;z-index:1;
 padding:36px 0 110px;
-border-top:1px solid rgba(90,162,255,.12);
+border-top:1px solid rgba(0,185,69,.18);
 text-align:center;color:var(--muted);font-size:.84rem;
 }
 .disclaimer{max-width:680px;margin:0 auto 12px;}
@@ -288,16 +288,16 @@ text-align:center;color:var(--muted);font-size:.84rem;
 position:fixed;bottom:0;left:0;right:0;z-index:30;
 display:none;gap:10px;
 padding:12px 14px calc(12px + env(safe-area-inset-bottom));
-background:rgba(4,11,28,.95);
+background:rgba(0,20,8,.97);
 backdrop-filter:blur(12px);
-border-top:1px solid rgba(90,162,255,.25);
+border-top:1px solid rgba(0,185,69,.30);
 }
 .sticky-cta a{
 flex:1;text-align:center;
 padding:14px 8px;font-size:.94rem;font-weight:800;border-radius:14px;
 }
-.sticky-cta .reg{background:linear-gradient(135deg,var(--blue-neon),#1a5fd4);color:#fff;box-shadow:0 6px 20px rgba(43,127,255,.45);}
-.sticky-cta .go{background:rgba(90,162,255,.12);border:2px solid rgba(90,162,255,.5);}
+.sticky-cta .reg{background:linear-gradient(135deg,#009c3b,#006b28);color:#fff;box-shadow:0 6px 20px rgba(0,185,69,.45);}
+.sticky-cta .go{background:rgba(255,223,0,.10);border:2px solid rgba(255,223,0,.5);}
 
 @media (max-width:900px){
 .hero-grid{grid-template-columns:1fr;gap:36px;}
@@ -364,7 +364,7 @@ Liberação imediata via Pix • +500% de Bônus
 Registrar-se com Bônus
 </a>
 <a class="btn btn-ghost" href="https://lknj.cc/af793c" target="_blank" rel="nofollow noopener noreferrer">
-<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="#5aa2ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="#ffdf00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 Ir para a Plataforma
 </a>
 </div>
@@ -377,16 +377,16 @@ Ir para a Plataforma
 <!-- phone illustration -->
 <div class="phone-wrap">
 <svg class="coin c1" width="84" height="84" viewBox="0 0 88 88">
-<circle cx="44" cy="44" r="42" fill="#123a8f" stroke="#5aa2ff" stroke-width="3"/>
-<circle cx="44" cy="44" r="30" fill="none" stroke="#35c8ff" stroke-width="2" stroke-dasharray="4 5"/>
-<text x="44" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="900" fill="#9cc6ff">R$</text>
+<circle cx="44" cy="44" r="42" fill="#004d1a" stroke="#ffdf00" stroke-width="3"/>
+<circle cx="44" cy="44" r="30" fill="none" stroke="#ffdf00" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="44" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="900" fill="#ffdf00">R$</text>
 </svg>
 <svg class="coin c2" width="68" height="68" viewBox="0 0 88 88">
-<circle cx="44" cy="44" r="42" fill="#0d2f77" stroke="#3d8bff" stroke-width="3"/>
-<text x="44" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="900" fill="#7fb6ff">R$</text>
+<circle cx="44" cy="44" r="42" fill="#002d10" stroke="#009c3b" stroke-width="3"/>
+<text x="44" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="900" fill="#aaffbb">R$</text>
 </svg>
 <svg class="coin c3" width="60" height="60" viewBox="0 0 88 88">
-<circle cx="44" cy="44" r="42" fill="#1a5fd4" stroke="#35c8ff" stroke-width="3"/>
+<circle cx="44" cy="44" r="42" fill="#009c3b" stroke="#ffdf00" stroke-width="3"/>
 <text x="44" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="900" fill="#eaf6ff">1</text>
 </svg>
 
@@ -421,32 +421,32 @@ Ir para a Plataforma
 <p class="section-sub">Tudo o que você precisa para acompanhar os jogos com agilidade e segurança.</p>
 <div class="grid">
 <div class="card">
-<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><path d="M3 17l5-6 4 4 6-8 3 4" stroke="#5aa2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 21h18" stroke="#35c8ff" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><path d="M3 17l5-6 4 4 6-8 3 4" stroke="#ffdf00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 21h18" stroke="#ffdf00" stroke-width="2.2" stroke-linecap="round"/></svg></div>
 <h3>Cotações acima da média</h3>
 <p>Odds competitivas no Brasileirão, Libertadores, Champions League e principais ligas.</p>
 </div>
 <div class="card">
-<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="#5aa2ff" stroke-width="2" stroke-linejoin="round"/></svg></div>
+<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="#ffdf00" stroke-width="2" stroke-linejoin="round"/></svg></div>
 <h3>Saque instantâneo via Pix</h3>
 <p>Seus ganhos caem direto na sua conta bancária em poucos minutos e sem taxas.</p>
 </div>
 <div class="card">
-<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="13" rx="2.5" stroke="#5aa2ff" stroke-width="2"/><path d="M9 21h6" stroke="#35c8ff" stroke-width="2.2" stroke-linecap="round"/><path d="M10 9l4.5 2.5L10 14V9z" fill="#35c8ff"/></svg></div>
+<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="13" rx="2.5" stroke="#ffdf00" stroke-width="2"/><path d="M9 21h6" stroke="#ffdf00" stroke-width="2.2" stroke-linecap="round"/><path d="M10 9l4.5 2.5L10 14V9z" fill="#ffdf00"/></svg></div>
 <h3>Transmissões ao vivo</h3>
 <p>Assista às partidas em tempo real direto pela plataforma enquanto acompanha os lances.</p>
 </div>
 <div class="card">
-<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#5aa2ff" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="#35c8ff" stroke-width="2"/><circle cx="12" cy="12" r="1.2" fill="#fff"/></svg></div>
+<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#ffdf00" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="#ffdf00" stroke-width="2"/><circle cx="12" cy="12" r="1.2" fill="#fff"/></svg></div>
 <h3>Mais de 10.000 opções</h3>
 <p>Catálogo completo de eventos esportivos e jogos online disponíveis 24 horas.</p>
 </div>
 <div class="card">
-<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.9 6.7 19l1-5.8-4.2-4.1 5.9-.9L12 3z" stroke="#5aa2ff" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.9 6.7 19l1-5.8-4.2-4.1 5.9-.9L12 3z" stroke="#ffdf00" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
 <h3>Vantagens VIP exclusivas</h3>
 <p>Cashback semanal e condições especiais para usuários ativos na plataforma.</p>
 </div>
 <div class="card">
-<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="9" r="6" stroke="#5aa2ff" stroke-width="2"/><path d="M13.5 13.5L21 21" stroke="#35c8ff" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+<div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="9" r="6" stroke="#ffdf00" stroke-width="2"/><path d="M13.5 13.5L21 21" stroke="#ffdf00" stroke-width="2.2" stroke-linecap="round"/></svg></div>
 <h3>Pix e Criptomoedas</h3>
 <p>Flexibilidade total para movimentar seu saldo em Reais (BRL) ou criptoativos.</p>
 </div>
