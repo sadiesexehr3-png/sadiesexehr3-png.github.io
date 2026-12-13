@@ -1,4 +1,4 @@
-﻿﻿﻿<!DOCTYPE html>
+﻿﻿﻿﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -39,7 +39,7 @@ a{text-decoration:none;color:inherit;}
 
 /* ---------- header ---------- */
 header{
-position:sticky;top:0;z-index:20;
+position:fixed;top:0;left:0;right:0;z-index:20;
 background:rgba(4,11,28,.88);
 backdrop-filter:blur(12px);
 border-bottom:1px solid rgba(90,162,255,.15);
@@ -60,7 +60,7 @@ transition:.25s;
 .header-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(43,127,255,.65);}
 
 /* ---------- hero ---------- */
-.hero{position:relative;padding:56px 0 76px;z-index:1;}
+.hero{position:relative;padding:100px 0 76px;z-index:1;}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;}
 .badge{
 display:inline-flex;align-items:center;gap:8px;
@@ -331,35 +331,11 @@ padding:14px 8px;font-size:.94rem;font-weight:800;border-radius:14px;
     rgba(4,11,28,.70) 50%,
     rgba(4,11,28,.92) 100%);
 }
-/* промокод поверх фона — фиксированный, поверх всего */
-#bg-promo{
-  position:fixed;
-  /* позиция: нижняя треть экрана, по центру — туда где поле промокода на баннерах */
-  bottom:22%;left:50%;
-  transform:translateX(-50%);
-  z-index:5;
-  pointer-events:none;
-  text-align:center;
-  font-family:'Segoe UI',Roboto,Arial,sans-serif;
-  font-weight:900;
-  font-size:clamp(1.1rem,4vw,1.9rem);
-  letter-spacing:4px;
-  color:#111;
-  /* имитация поля ввода с баннеров */
-  background:rgba(255,255,255,0.88);
-  padding:8px 32px;
-  border-radius:10px;
-  min-width:220px;
-  box-shadow:0 2px 16px rgba(0,0,0,.18);
-  white-space:nowrap;
-}
-@media(max-width:640px){
-  #bg-promo{font-size:1.1rem;padding:7px 20px;letter-spacing:2px;bottom:18%;}
-}</style>
+</style>
 </head>
 <body>
 <div id="bg-image"></div>
-<div id="bg-promo">1w_55505</div>
+
 
 <div class="glow glow-1"></div>
 <div class="glow glow-2"></div>
