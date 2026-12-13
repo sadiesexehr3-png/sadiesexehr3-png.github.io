@@ -1,4 +1,4 @@
-﻿﻿<!DOCTYPE html>
+﻿﻿﻿<!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
@@ -1056,17 +1056,75 @@
 
 
 
-  <script>
-    (function () {
-      var imgs = [
-        'img/1.jpg', 'img/2.jpg', 'img/3.jpg', 'img/4.jpg',
-        'img/5.jpg', 'img/6.jpg', 'img/7.jpg', 'img/8.jpg', 'img/9.jpg'
-      ];
-      var pick = imgs[Math.floor(Math.random() * imgs.length)];
-      var el = document.getElementById('bg-image');
-      if (el) el.style.backgroundImage = 'url(' + pick + ')';
-    })();
-  </script>
+  <!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-XXXXXXXXXX');
+</script>
+
+<script>
+(function(){
+  var imgs = [
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/ceb07eba08b076e245dcd18b457687cf6dede6a84bda70c582.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/8a605aa232cc950a7209fde5458245c5b1c2ca78808e311d5a.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/847d0ff0f136a1318edc2ee687ccbf39d70bd110ddb3757ddb.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/d7152ea1648a3a4a6c9a9652b987d624511cb0ea9befecec4a.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/b07bcff8b522697a5f413abf84415777e24d06aa15cced48be.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/2b86fb0df72181c60105ce8673c2c3d5fcde61ed8142bdcb81.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/62f479bb1009ec50bd09e36f47a1dee85176670cc14d9391fb.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/255b01da54a7530277224ac7096f8d21a08d65e82668708c4b.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/4b0dc6b14ee64b5ad7b6235dd36a4262d6c76e99e1b78bbb3a.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/50e262af0d6a28a699050eb0041a7b6f1c0e55a536204a99a3.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/8132a3f17d0d1c33cd3d6b28e34b9e843aa0c818ebc42ac84c.jpg',
+    'https://1win.run/imgproxy/size_768/promo-files-uploads/808c959cde031ba29f178035cf8bb4b3a5a90aa1ec7b2360b6.jpg'
+  ];
+
+  var idx  = Math.floor(Math.random() * imgs.length);
+  var pick = imgs[idx];
+  var bid  = pick.replace(/.*\//, '').replace('.jpg','').slice(-8);
+
+  var el = document.getElementById('bg-image');
+  if (el) el.style.backgroundImage = 'url(' + pick + ')';
+
+  // показ баннера
+  gtag('event', 'banner_shown', { banner_id: bid });
+
+  // клик по ссылке регистрации
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest('a');
+    if (a && a.href && a.href.indexOf('lknj.cc') !== -1) {
+      gtag('event', 'registration_click', { banner_id: bid, element: (a.className || a.textContent.trim()).slice(0,40) });
+    }
+  });
+
+  // копирование промокода
+  document.addEventListener('click', function(e) {
+    if (e.target.closest('.promo-hint') || e.target.closest('.promo-big')) {
+      gtag('event', 'promo_copy', { banner_id: bid });
+    }
+  });
+
+  // глубина скролла
+  var marks = {25:false,50:false,75:false,100:false};
+  window.addEventListener('scroll', function() {
+    var h = document.body.scrollHeight - window.innerHeight;
+    if (!h) return;
+    var pct = Math.round(window.scrollY / h * 100);
+    [25,50,75,100].forEach(function(m){
+      if (!marks[m] && pct >= m) { marks[m]=true; gtag('event','scroll_depth',{banner_id:bid,depth:m}); }
+    });
+  }, {passive:true});
+
+  // время на странице
+  [10,30,60,120].forEach(function(s){
+    setTimeout(function(){ gtag('event','time_on_page',{banner_id:bid,seconds:s}); }, s*1000);
+  });
+
+})();
+</script>
 </body>
 
 </html>
